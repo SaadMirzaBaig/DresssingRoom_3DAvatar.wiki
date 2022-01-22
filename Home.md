@@ -20,5 +20,5 @@ visible polygons of the character poking through the clothing.
 ## **Assets used**
 
 * Mixamo for the 3D Model (https://www.mixamo.com/#/?page=1&query=ninja&type=Character)
-* Mixamo for the animation
+* Mixamo for the animation/poses
 * Unity Assets Store for UI Buttons (https://assetstore.unity.com/packages/2d/gui/icons/371-simple-buttons-pack-97516)
