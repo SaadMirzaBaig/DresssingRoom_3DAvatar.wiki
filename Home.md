@@ -3,7 +3,7 @@ Welcome to the RealityAndBeyond wiki!
 ## **Softwares used:**
 
 * Blender (For creating blendshapes)
-* Unity3D (For the mechanics)
+* Unity3D version 2019.4.31f1 (For the mechanics)
 * Visual Studio (For scripting)
 ## **Task**
 
